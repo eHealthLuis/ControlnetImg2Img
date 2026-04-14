@@ -1,0 +1,76 @@
+{
+  "_comment": "AI Image Style Transformer — settings file. Edit these values to tune the output.",
+
+  "replicate_api_token": "",
+
+  "model": "jagilley/controlnet-canny",
+
+  "defaults": {
+    "edge_threshold": 80,
+    "edge_influence": 0.6,
+    "guidance_scale": 7.0,
+    "num_inference_steps": 50,
+    "image_resolution": "512"
+  },
+
+  "art_styles": {
+    "Van Gogh": {
+      "prompt": "painting by Vincent van Gogh, thick swirling impasto brushstrokes, vivid yellows and cobalt blues, post-impressionist, expressive, heavy texture, painted canvas",
+      "negative_prompt": "photo, realistic, 3d, smooth, flat, comic, cartoon, anime, digital art, outline, lineart"
+    },
+    "Rembrandt": {
+      "prompt": "oil painting by Rembrandt van Rijn, dramatic chiaroscuro, deep warm shadows, golden candlelight, dark background, old master baroque, museum quality",
+      "negative_prompt": "photo, realistic, bright, flat, cartoon, anime, modern, digital, outline, sketch"
+    },
+    "Watercolor": {
+      "prompt": "watercolor painting, soft translucent washes, blooming wet edges, pastel tones, visible paper texture, loose expressive brushstrokes, fine art illustration",
+      "negative_prompt": "photo, realistic, 3d, oil paint, hard lines, cartoon, digital, dark, outline, lineart"
+    },
+    "Impressionist": {
+      "prompt": "impressionist oil painting, Claude Monet style, loose broken brushstrokes, dappled natural light, vibrant complementary colors, plein air, painterly texture",
+      "negative_prompt": "photo, realistic, sharp lines, anime, digital, flat, cartoon, 3d, outline"
+    },
+    "Pencil Sketch": {
+      "prompt": "detailed pencil drawing, graphite sketch on white paper, fine cross-hatching, careful shading, black and white, sketchbook, hand-drawn artist study",
+      "negative_prompt": "color, paint, digital, cartoon, anime, photo, 3d"
+    },
+    "Charcoal": {
+      "prompt": "charcoal drawing on textured paper, expressive dark strokes, smudged tonal shading, strong black and white contrast, raw gestural marks, fine art",
+      "negative_prompt": "color, paint, digital, cartoon, photo, 3d, smooth"
+    },
+    "Oil Painting": {
+      "prompt": "classical oil painting, rich impasto brushwork, old masters technique, warm glazed colors, luminous depth, museum quality fine art",
+      "negative_prompt": "comic, cartoon, anime, digital, flat, photo, 3d, sketch, outline"
+    },
+    "Anime": {
+      "prompt": "anime illustration, clean cel-shaded coloring, vibrant saturated colors, soft gradients, professional anime studio quality, expressive style",
+      "negative_prompt": "photo, realistic, oil paint, watercolor, western cartoon, 3d, rough, outline"
+    },
+    "Children's Book": {
+      "prompt": "children's book illustration, warm friendly colors, soft rounded shapes, gentle color fills, storybook painting style, wholesome and friendly, gouache and ink",
+      "negative_prompt": "dark, scary, realistic, photo, 3d, anime, harsh shadows, outline"
+    },
+    "Cartoon": {
+      "prompt": "cartoon illustration, bright flat color fills, bold clean style, expressive coloring, animated TV show quality",
+      "negative_prompt": "photo, realistic, oil paint, watercolor, anime, 3d, dark, gritty, outline"
+    },
+    "Pop Art": {
+      "prompt": "pop art painting, Roy Lichtenstein style, bold flat graphic colors, halftone dot pattern, thick black outlines, high contrast, retro 1960s graphic art",
+      "negative_prompt": "realistic, photo, soft, watercolor, oil paint, anime, 3d, dark"
+    },
+    "Art Nouveau": {
+      "prompt": "Art Nouveau illustration, Alphonse Mucha style, elegant flowing organic lines, ornate botanical motifs, muted jewel tones, decorative fine art",
+      "negative_prompt": "cartoon, anime, modern, digital, 3d, photo, rough, harsh, outline"
+    },
+    "Fantasy Art": {
+      "prompt": "epic fantasy concept art illustration, dramatic cinematic lighting, highly detailed painterly style, magical atmospheric depth, rich color palette",
+      "negative_prompt": "comic strip, flat anime, photo, 3d render, rough, cartoon, outline"
+    },
+    "Pixel Art": {
+      "prompt": "retro 16-bit pixel art, crisp visible pixels, limited color palette, SNES era video game sprite style, sharp pixel edges, no anti-aliasing",
+      "negative_prompt": "smooth, realistic, photo, oil paint, watercolor, blurry, 3d"
+    }
+  },
+
+  "global_negative_prompt": "blurry, low quality, bad anatomy, ugly, deformed, extra limbs, watermark, signature, text, logo, out of frame"
+}
